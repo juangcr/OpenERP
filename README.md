@@ -1,2 +1,2 @@
 # OpenERP
-Open-source general ERP system.
+An open-sourced, general ERP system.
